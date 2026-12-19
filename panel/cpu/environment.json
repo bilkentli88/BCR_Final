@@ -1,0 +1,7 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "panel": "9a32e727b68f1171ebe56b6e8a0a9904b9f2d02ff20706a85f5385bec063722e"
+}

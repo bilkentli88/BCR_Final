@@ -1,0 +1,14 @@
+{
+  "regimes": [
+    "D1_low_change",
+    "D2_moderate_change",
+    "D3_high_targeted_drift"
+  ],
+  "budgets": {
+    "B_low": 4236.557745,
+    "B_medium": 7262.67042,
+    "B_high": 10288.783095
+  },
+  "maintenance": 197.740845,
+  "repair": 65.948662
+}
